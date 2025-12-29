@@ -1,0 +1,115 @@
+*
+{
+    margin: 0;
+    padding:0;
+}
+body
+{
+background-color: rgb(52, 162, 206);
+font-family: 'Times New Roman', Times, Serif;
+
+}
+header
+{
+    background-color: rgb(68, 122, 230);
+    color:#edebf3;
+    text-align: center;
+}
+nav {
+    background-color: rgb(144, 218, 236);
+    color: #5032d6;
+    padding: 20px;
+}
+nav a{
+    color: #5032d6;
+    text-decoration: none;
+    padding: 10px;
+}
+nav a:hover{
+    color: orangered;
+    text-decoration: underline;
+}
+#about_sec
+{
+    padding: 30px 20px;
+}
+#short h1
+{
+    color: #5032d6;
+}
+#projects_sec
+{
+    padding: 30px 20px;
+    display: flex;
+    /* yaxis x-axis */
+}
+#sd1,#sd2,#sd3
+{
+    background-color: rgb(140, 168, 159);
+    border: 1px solid red;
+    padding: 15px;
+    border-radius: 10px;
+    margin: 10px;
+}
+#sd1:hover,#sd2:hover,#sd3:hover{
+    transform: scale(1.05);
+    cursor: pointer;
+}
+#title
+{
+    padding: 30px 20px;
+}
+#tit
+{
+    color: #5032d6;
+}
+*
+{
+    margin:0;
+    padding:0;
+}
+body
+{
+    background: linear-gradient(90deg,rgba(226,0,255,0.04) 0%, rgba(0,80,255,0.39) 80%);   
+}
+label
+{
+    display: block; 
+}
+input[type="text"],input[type="password"],
+input[type="email"],input[type="number"],
+select,input[type="Url"]
+{
+   width: 250px;
+   height: 30px;
+}
+select
+{
+    background-color: rgb(89, 184, 231);
+}
+form{
+    width: 50%;
+    margin-left: 300px;
+    padding-left: 150px;
+    padding-right: 150px;
+}
+header
+{
+    text-align: center;
+}
+.b1
+{
+    background-color: blue;
+    color: white;
+    padding: 10px 20px;
+    padding-right: 40px;
+    border-radius: 20px;
+    border: 1;
+    cursor: pointer;
+
+}
+label span
+{
+    color: red;
+}
+
